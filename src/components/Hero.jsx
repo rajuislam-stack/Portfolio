@@ -47,7 +47,7 @@ export default function Hero() {
 
       
       <div className="flex flex-col items-center w-full">
-        <p>SCOLL TO EXPLORE</p>
+        <p>SCROLL TO EXPLORE</p>
         <i class="fa-solid fa-arrow-down"></i>
       </div>
    </>

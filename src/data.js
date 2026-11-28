@@ -179,22 +179,113 @@ export const servicesData = [
 export const serviceHighlights = [
   {
     id: 1,
-    value: "1+",
-    label: "Years of Daily Coding Practice",
+    icon:'fa-regular fa-calendar-check',
+    value: "1.6+",
+    label: "Years of Experience",
   },
   {
     id: 2,
+    icon:"fa-solid fa-layer-group",
     value: "10+",
     label: "Frontend & Web Apps Built",
   },
   {
     id: 3,
-    value: "3",
+    icon:'fa-solid fa-gears',
+    value: "3+",
     label: "Core Service Tracks",
   },
   {
     id: 4,
+    icon:'fa-regular fa-circle-check',
     value: "100%",
     label: "Hands-On & Detail-Focused Execution",
+  },
+];
+
+
+//For Contact Section
+
+// 1. Contact Information Array (Contact Section)
+
+export const contactInfoData = [
+  {
+    id: "email",
+    label: "Email",
+    value: "lifeslow1234r@gmail.com", 
+    href: "mailto:lifeslow1234r@gmail.com",
+    faIcon: "fa-solid fa-envelope",
+  },
+  {
+    id: "phone",
+    label: "Phone",
+    value: "+880 1755474787", 
+    href: "tel:+8801755474787",
+    faIcon: "fa-solid fa-phone",
+  },
+  {
+    id: "location",
+    label: "Location",
+    value: "Remote • Rangpur, Bangladesh",
+    href: null,
+    faIcon: "fa-solid fa-location-dot",
+  },
+];
+
+// 2. Services Offered Array (Contact Section)
+
+export const servicesOfferedData = [
+  {
+    id: "fullstack-web",
+    title: "Full-Stack Web Apps",
+    subtitle: "PHP, MySQL & Laravel solutions",
+    faIcon: "fa-solid fa-server",
+  },
+  {
+    id: "frontend-ui",
+    title: "Frontend Engineering",
+    subtitle: "Responsive React & Tailwind UI",
+    faIcon: "fa-solid fa-code",
+  },
+  {
+    id: "bug-fixing",
+    title: "Bug Fixing & Polish",
+    subtitle: "Clean logic & UI layout fixes",
+    faIcon: "fa-solid fa-screwdriver-wrench",
+  },
+  {
+    id: "architecture-setup",
+    title: "Structured Setup",
+    subtitle: "Maintainable code & deployment",
+    faIcon: "fa-solid fa-layer-group",
+  },
+];
+
+//3. Social Media Links
+
+export const connectLinksData = [
+  {
+    id: "github",
+    label: "GitHub",
+    url: "https://github.com/rajuislam-stack",
+    faIcon: "fa-brands fa-github",
+  },
+  {
+    id: "whatsapp",
+    label: "WhatsApp",
+    url: "https://wa.me/8801755474787",
+    faIcon: "fa-brands fa-whatsapp",
+  },
+  {
+    id: "facebook",
+    label: "Facebook",
+    url: "https://web.facebook.com/rajuislamstack/", 
+    faIcon: "fa-brands fa-facebook-f",
+  },
+  {
+    id: "email",
+    label: "Email",
+    url: "mailto:lifeslow1234r@gmail.com",
+    faIcon: "fa-solid fa-envelope",
   },
 ];

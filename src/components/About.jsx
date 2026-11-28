@@ -66,7 +66,7 @@ export default function About() {
              <div className="grid grid-cols-2 m-2">
                   <div>
                      <i class="fa-brands fa-react"></i>
-                     <h1>1.5+</h1>
+                     <h1>1.6+</h1>
                      <p>Years Experience</p>
                   </div>
 

@@ -7,14 +7,25 @@ export default function ServiceCard({servicesObj}) {
       <h3>{servicesObj.title}</h3>
 
       <div className="flex gap-4">
-        <span>{servicesObj.role}</span>
-        <span>{servicesObj.badge}</span>
+
+         <div className="flex justify-center items-center gap-2">
+          <Icon icon="lucide:code"/> 
+          <span>{servicesObj.role}</span>
+         </div>
+        
+          <div className="flex justify-center items-center gap-2">
+            <Icon icon="lucide:check-circle"/> 
+            <span>{servicesObj.badge}</span>
+          </div>
       </div>
   
      <p>{servicesObj.summary}</p>
 
       <div>
-        <h5>Available For</h5>
+        <h5 className="flex justify-start items-center gap-2"> 
+        <Icon icon="lucide:briefcase-business"/> 
+        Available For
+        </h5>
          
          <ul className="flex flex-col gap-4">
            {servicesObj.deliverables.map((text,i)=>{
@@ -28,8 +39,10 @@ export default function ServiceCard({servicesObj}) {
 
 
       <div>
-        <Icon icon="code"></Icon>
-        <h3>Technologies Used</h3>
+        <h3 className=" flex justify-start items-center">
+          <Icon icon="lucide:code-2"/>
+          Technologies Used
+        </h3>
       
         <ul className="flex flex-wrap gap-4">
           {servicesObj.technologies.map((tech,i)=>{

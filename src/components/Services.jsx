@@ -1,6 +1,7 @@
 import { servicesData } from "../data";
 import { serviceHighlights } from "../data";
 import ServiceCard from "./ServiceCard";
+import ServiceHightLightCard from "./ServiceHightLightCard";
 
 export default function Services() {
   return (
@@ -20,6 +21,15 @@ export default function Services() {
            }
 
       </div>
+
+
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
+            {
+            serviceHighlights.map((hightlightObj)=>{
+              return <ServiceHightLightCard hightlightObj={hightlightObj} key={hightlightObj.id}/>
+            })
+           }
+       </div>
       
     </section>
   )

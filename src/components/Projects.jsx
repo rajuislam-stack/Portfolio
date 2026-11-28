@@ -41,7 +41,7 @@ export default function Projects() {
 
          {/*//left and right button*/}
 
-        <div className="relative flex justify-between items-center z-30 w-full h-full  p-4 sm:p-8">
+        <div className="relative flex justify-between items-center z-40 w-full h-full  p-4 sm:p-8">
            <button onClick={handlePrevious} className="next-prev-btn">
              <Icon icon="mdi:chevron-left" className="text-4xl "></Icon>
            </button>   
