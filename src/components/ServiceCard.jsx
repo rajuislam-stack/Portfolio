@@ -3,7 +3,7 @@ import { Icon } from "@iconify/react"
 
 export default function ServiceCard({servicesObj}) {
   return (
-    <div className="flex flex-col w-[45%] h-fit bg-black/10 shadow-2xl rounded-2xl m-4 p-4">
+    <div className="flex flex-col w-full md:w-[45%] h-fit bg-black/10 shadow-2xl rounded-2xl m-4 p-4">
       <h3>{servicesObj.title}</h3>
 
       <div className="flex gap-4">

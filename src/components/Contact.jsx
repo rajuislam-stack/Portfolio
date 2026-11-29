@@ -1,9 +1,22 @@
+import { formFields } from "../data";
 import { contactInfoData } from "../data";
 import { servicesOfferedData } from "../data";
 import { connectLinksData } from "../data";
 
 
 export default function Contact() {
+
+const formFieldsElement = formFields.map((formFieldsObj)=>{
+   return <div key={formFieldsObj.id}>
+            <p>{formFieldsObj.label}</p>
+            <div>
+               <span><i className={formFieldsObj.icon}></i></span>
+               <input type={formFieldsObj.type} placeholder={formFieldsObj.placeholder}/>
+            </div>
+   </div>
+})
+
+
  
 const contactInfoElement = contactInfoData.map((contactInfoObj)=>{
    return <a key={contactInfoObj.id} 
@@ -62,28 +75,13 @@ const connectLinksElement =  connectLinksData.map((connectLinksObj)=>{
 
       <div className="flex flex-col md:flex-row gap-2 ">
           <form className="w-full bg-blue-100 m-2">
-               <h2>Send Message</h2>
-               <label>
-                  Your name <br />
-                  <input type="text" placeholder="Enter your full name" />
-               </label> <br />
-
-               <label>
-                  Email address <br />
-                  <input type="email" placeholder="Enter your email address" />
-               </label> <br />
-
-               <label>
-                  Subject <br />
-                  <input type="text" placeholder="Project discussion, bug fixing, collaboration, etc." />
-               </label> <br />
-
-               <label>
-                  Message <br />
-                  <textarea className="border-2 " placeholder="Tell me about your project scope, timeline, and requirements...">
-                  </textarea>
-               </label> <br />
-
+               <h2>
+                  <i class="fa-regular fa-paper-plane mr-2"></i> 
+                   Send Message
+               </h2>
+               
+               { formFieldsElement}
+               
                <input type="submit" value="Send Message" />
           </form>
           
@@ -116,7 +114,7 @@ const connectLinksElement =  connectLinksData.map((connectLinksObj)=>{
                  </div>
 
                  <span>
-                  <i class="fa-solid fa-arrow-right"></i>
+                  <i className="fa-solid fa-arrow-right"></i>
                  </span>
              </div>
           </div>

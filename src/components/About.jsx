@@ -65,25 +65,25 @@ export default function About() {
           <div>
              <div className="grid grid-cols-2 m-2">
                   <div>
-                     <i class="fa-brands fa-react"></i>
+                     <i className="fa-brands fa-react"></i>
                      <h1>1.6+</h1>
                      <p>Years Experience</p>
                   </div>
 
                   <div>
-                     <i class="fa-solid fa-hammer"></i>
+                     <i className="fa-solid fa-hammer"></i>
                      <h1>3+</h1>
                      <p>  Core Tech Stacks (React, PHP, Tailwind)</p>
                   </div>
 
                   <div>
-                      <i class="fa-regular fa-lightbulb"></i>
+                      <i className="fa-regular fa-lightbulb"></i>
                       <h1>93%+</h1>
                       <p>JavaScript Proficiency</p>
                   </div>
 
                   <div>
-                   <i class="fa-solid fa-paintbrush"></i>
+                   <i className="fa-solid fa-paintbrush"></i>
                     <h1>100%</h1>
                     <p>Dedication to Clean Code & Logic</p>
                   </div>
@@ -92,7 +92,7 @@ export default function About() {
              <div className="flex flex-col gap-2">
                  <div className="flex gap-2 m-2">
                      <div>
-                      <i class="fa-solid fa-layer-group"></i>
+                      <i className="fa-solid fa-layer-group"></i>
                      </div>
                      
                      <div>
@@ -104,7 +104,7 @@ export default function About() {
 
                   <div className="flex gap-2">
                      <div>
-                      <i class="fa-solid fa-brain"></i>
+                      <i className="fa-solid fa-brain"></i>
                      </div>
                      
                      <div>
@@ -116,7 +116,7 @@ export default function About() {
 
                   <div className="flex gap-2">
                      <div>
-                      <i class="fa-solid fa-arrow-trend-up"></i>
+                      <i className="fa-solid fa-arrow-trend-up"></i>
                      </div>
                      
                      <div>

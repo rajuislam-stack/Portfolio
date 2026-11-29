@@ -11,31 +11,30 @@ export default function Hero() {
 
           <p>"Crafting scalable full-stack web apps with React, PHP & Tailwind — driven by a deep love for problem solving and clean architecture."</p>
 
-          <div className="flex">
-            <button >
-             <i class="fa-regular fa-envelope"></i>
+          <div className="flex gap-2">
+            <a href="mailto:lifeslow1234r@gmail.com" target="_blank">
+             <i className="fa-regular fa-envelope"></i>
               Let's Connect
-            </button> 
+            </a> 
 
-            <button>
-              <i class="fa-regular fa-circle-down"></i>
+            <a href="#">
+              <i className="fa-regular fa-circle-down"></i>
               Download CV
-            </button>
+            </a>
           </div>
 
           <div className="flex gap-4">
-             <a href="#github">
-              <i class="fa-brands fa-github"></i>
+             <a href="https://github.com/rajuislam-stack" target="_blank">
+              <i className="fa-brands fa-github"></i>
              </a>
 
-             <a href="#whatsapp">
-              <i class="fa-brands fa-whatsapp"></i>
-             </a>
+              <a href="https://web.facebook.com/profile.php?id=61597006561575" target="_blank">
+              <i className="fa-brands fa-facebook-f"></i>
+              </a>
 
-             <a href="#gmail">
-              <i class="fa-regular fa-envelope"></i>
+             <a href="https://wa.me/8801755474787" target="_blank">
+              <i className="fa-brands fa-whatsapp"></i>
              </a>
-
           </div>
 
         </div>
@@ -48,7 +47,7 @@ export default function Hero() {
       
       <div className="flex flex-col items-center w-full">
         <p>SCROLL TO EXPLORE</p>
-        <i class="fa-solid fa-arrow-down"></i>
+        <i className="fa-solid fa-arrow-down"></i>
       </div>
    </>
   )

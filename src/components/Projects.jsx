@@ -5,14 +5,13 @@ import { Icon } from "@iconify/react";
 
 
 export default function Projects() {
-  const [projects, setProjects] = useState(projectsInfo);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const currentProject = projects[currentIndex];
+  const currentProject = projectsInfo[currentIndex];
 
-  const handlePrevious = ()=>{setCurrentIndex((index)=> index === 0 ? (projects.length - 1) : (index - 1) )}
+  const handlePrevious = ()=>{setCurrentIndex((index)=> index === 0 ? (projectsInfo.length - 1) : (index - 1) )}
  
   function handleNext(){
-     setCurrentIndex((index)=> index === projects.length - 1 ? 0 : (index + 1));
+     setCurrentIndex((index)=> index === projectsInfo.length - 1 ? 0 : (index + 1));
   }
 
 
@@ -61,10 +60,11 @@ export default function Projects() {
 
                <ul className="flex justify-around w-fit gap-4" >
                  {currentProject.tech.map((t,i)=>{
-                  return <>
-                   <li key={i} className="bg-white/10 rounded-2xl p-2 backdrop-blur-lg">{t}</li>
-                  </>
-                 })}
+                  return <li key={i} className="bg-white/10 rounded-2xl p-2 backdrop-blur-lg">
+                    {t}
+                    </li>
+                  
+                  })}
                </ul>
 
                <p>{currentProject.subtitle}</p>

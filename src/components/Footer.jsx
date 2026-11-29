@@ -1,6 +1,9 @@
 import { connectLinksData } from "../data";
 
 export default function Footer() {
+  let currentDate = new Date();
+  let currentYear = currentDate.getFullYear();
+
 const connectLinksElement =  connectLinksData.map((connectLinksObj)=>{
    return <a key={connectLinksObj.id} 
              className="bg-red-100"
@@ -21,11 +24,11 @@ const connectLinksElement =  connectLinksData.map((connectLinksObj)=>{
           <p>Full-Stack Web & Frontend Developer • PHP, Laravel & React</p>
         </div>
 
-        <p> © 2026 Made with <i className="fa-solid fa-code text-cyan-900"></i> by Raju Islam</p>
+        <p> © {currentYear} Made with <i className="fa-solid fa-code text-cyan-900"></i> by Raju Islam</p>
 
         <div className="flex gap-2">
            {connectLinksElement}
-           <a href="https://www.youtube.com/@lifeslowR">
+           <a href="https://www.youtube.com/@lifeslowR" target="_blank">
              <i className="fa-brands fa-youtube"></i>
            </a>
         </div>

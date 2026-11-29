@@ -6,6 +6,49 @@ import charCounterImg from './assets/char-counter.png';
 import passwordGenImg from './assets/password-generator.png';
 
 
+//For Navigation section
+
+export const navLinksData = [
+  {
+    id: "home",
+    label: "Home",
+    href: "#home",
+    faIcon: "fa-solid fa-house", 
+  },
+  {
+    id: "about",
+    label: "About",
+    href: "#about",
+    faIcon: "fa-regular fa-user",
+  },
+  {
+    id: "stack",
+    label: "Stack",
+    href: "#stack",
+    faIcon: "fa-solid fa-code",
+  },
+  {
+    id: "works",
+    label: "Works",
+    href: "#works",
+    faIcon: "fa-solid fa-hammer",
+  },
+  {
+    id: "services",
+    label: "Services",
+    href: "#services",
+    faIcon: "fa-brands fa-servicestack",
+  },
+  {
+    id: "contact",
+    label: "Let's build",
+    href: "#contact",
+    faIcon: "fa-regular fa-envelope",
+  },
+];
+
+
+
 //For Project Section
 
 export const projectsInfo = [
@@ -279,7 +322,7 @@ export const connectLinksData = [
   {
     id: "facebook",
     label: "Facebook",
-    url: "https://web.facebook.com/rajuislamstack/", 
+    url: "https://web.facebook.com/profile.php?id=61597006561575", 
     faIcon: "fa-brands fa-facebook-f",
   },
   {
@@ -287,5 +330,43 @@ export const connectLinksData = [
     label: "Email",
     url: "mailto:lifeslow1234r@gmail.com",
     faIcon: "fa-solid fa-envelope",
+  },
+];
+
+
+//4. For Form section
+
+export const formFields = [
+  {
+    id: 1,
+    name: "name",
+    label: "Your name",
+    type: "text",
+    placeholder: "Enter your full name",
+    icon: "fa-regular fa-user",
+  },
+  {
+    id: 2,
+    name: "email",
+    label: "Email address",
+    type: "email",
+    placeholder: "Enter your email address",
+    icon: "fa-regular fa-envelope",
+  },
+  {
+    id: 3,
+    name: "subject",
+    label: "Subject",
+    type: "text",
+    placeholder: "Project discussion, bug fixing, collaboration, etc.",
+    icon: "fa-regular fa-pen-to-square", 
+  },
+  {
+    id: 4,
+    name: "message",
+    label: "Message",
+    type: "textarea",
+    placeholder: "Tell me about your project scope, timeline, and requirements...",
+    icon: null, 
   },
 ];
