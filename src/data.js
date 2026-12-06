@@ -48,6 +48,201 @@ export const navLinksData = [
 ];
 
 
+//For About Section
+
+export const aboutInfo = [
+  {
+    id: 1,
+    label: "Name",
+    value: "Raju Islam",
+  },
+  {
+    id: 2,
+    label: "Role",
+    value: "Full-Stack Web Developer & Problem Solver",
+  },
+  {
+    id: 3,
+    label: "Focus",
+    value: "React, Tailwind CSS, PHP & Algorithms",
+  },
+  {
+    id: 4,
+    label: "Education",
+    value: "HSC Studies (Dinajpur Education Board)",
+  },
+  {
+    id: 5,
+    label: "Languages",
+    value: "Bengali (Native), English (Technical & Communicative)",
+  },
+  {
+    id: 6,
+    label: "Specialty",
+    value: "Frontend Architecture & Problem Solving",
+  },
+];
+
+
+export const statsData = [
+  {
+    id: 1,
+    icon: "fa-brands fa-react",
+    value: "1.6+",
+    label: "Years Experience",
+  },
+  {
+    id: 2,
+    icon: "fa-solid fa-hammer",
+    value: "3+",
+    label: "Core Tech Stacks (React, PHP, Tailwind)",
+  },
+  {
+    id: 3,
+    icon: "fa-regular fa-lightbulb",
+    value: "93%+",
+    label: "JavaScript Proficiency",
+  },
+  {
+    id: 4,
+    icon: "fa-solid fa-paintbrush",
+    value: "100%",
+    label: "Dedication to Clean Code & Logic",
+  },
+];
+
+
+export const coreStrengths = [
+  {
+    id: 1,
+    icon: "fa-solid fa-layer-group",
+    title: "Full-Stack Expertise",
+    description:
+      "Mastery in frontend interactive UI (React, Tailwind, Framer Motion) with solid understanding of backend logic using PHP.",
+  },
+  {
+    id: 2,
+    icon: "fa-solid fa-brain",
+    title: "Problem-Solving Mindset",
+    description:
+      "Strong passion for writing optimized algorithms, data structures, and logical troubleshooting.",
+  },
+  {
+    id: 3,
+    icon: "fa-solid fa-arrow-trend-up",
+    title: "Growth Mindset",
+    description:
+      "Continuously learning, refactoring code architecture, and improving technical problem-solving skills every single day.",
+  },
+];
+
+
+//For Skills Section
+
+export const skillsData = [
+  {
+    id: 1,
+    name: "HTML",
+    icon: "skill-icons:html",
+  },
+  {
+    id: 2,
+    name: "CSS",
+    icon: "skill-icons:css",
+  },
+  {
+    id: 3,
+    name: "Tailwind CSS",
+    icon: "skill-icons:tailwindcss-dark",
+  },
+  {
+    id: 4,
+    name: "JavaScript",
+    icon: "skill-icons:javascript",
+  },
+  {
+    id: 5,
+    name: "React",
+    icon: "skill-icons:react-dark",
+  },
+  {
+    id: 6,
+    name: "PHP",
+    icon: "skill-icons:php-dark",
+  },
+  {
+    id: 7,
+    name: "Framer Motion",
+    icon: "devicon:framermotion",
+  },
+  {
+    id: 8,
+    name: "C",
+    icon: "skill-icons:c",
+  },
+  {
+    id: 9,
+    name: "CodeBlocks",
+    icon: "simple-icons:codeblocks",
+  },
+  {
+    id: 10,
+    name: "Git",
+    icon: "logos:git-icon",
+  },
+  {
+    id: 11,
+    name: "GitHub",
+    icon: "logos:github-icon",
+  },
+  {
+    id: 12,
+    name: "Figma",
+    icon: "logos:figma",
+  },
+  {
+    id: 13,
+    name: "Vercel",
+    icon: "devicon:vercel-wordmark",
+  },
+  {
+    id: 14,
+    name: "Visual Studio Code",
+    icon: "logos:visual-studio-code",
+  },
+];
+
+
+export const highlightsData = [
+  {
+    id: 1,
+    metric: "1.6+ year",
+    title: "Core Logic & Learning",
+    description:
+      "Consistently sharpening analytical thinking through daily practice, fundamental problem solving, basic data structures, and understanding time/space complexity.",
+  },
+  {
+    id: 2,
+    metric: "10+ Tools",
+    title: "Frontend Stack Mastery",
+    description:
+      "Proficient in modern web tools including HTML5, CSS3, Sass, Tailwind CSS, JavaScript, and React to build responsive user interfaces.",
+  },
+  {
+    id: 3,
+    metric: "Backend Focus",
+    title: "PHP & Laravel Architecture",
+    description:
+      "Building reliable server-side logic with core PHP while actively advancing toward full-stack architecture with Laravel and MySQL.",
+  },
+  {
+    id: 4,
+    metric: "100% Dedicated",
+    title: "Commitment & Passion",
+    description:
+      "Committed to writing clean, maintainable code with absolute dedication, constantly learning, and striving to deliver the best result for every project.",
+  },
+];
 
 //For Project Section
 

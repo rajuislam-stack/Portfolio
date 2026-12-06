@@ -16,15 +16,18 @@ export default function Projects() {
 
 
   return (
-    <section className="flex flex-col justify-start items-center gap-4">
-      <span id="works">My Projects</span>
+    <section className="flex w-full flex-col items-center gap-10  py-16  md:py-24 ;">
+    
+      <div className="section-head">
+      <span className="eyebrow" id="works">My Projects</span>
 
-      <h3>Featured Works & Practice Projects</h3>
+      <h3 className="section-title">Featured Works & Practice Projects</h3>
 
-      <p>A showcase of real-world applications built with clean architecture, modern frontend frameworks, and structured backend logic.</p>
+      <p className="section-desc">A showcase of real-world applications built with clean architecture, modern frontend frameworks, and structured backend logic.</p>
+      </div>
   
 
-       <div className="min-h-screen w-full relative ">
+       <div className="project-stage ">
           
         {/* Background img */}
 
@@ -40,7 +43,7 @@ export default function Projects() {
 
          {/*//left and right button*/}
 
-        <div className="relative flex justify-between items-center z-40 w-full h-full  p-4 sm:p-8">
+        <div className="stage-nav ">
            <button onClick={handlePrevious} className="next-prev-btn">
              <Icon icon="mdi:chevron-left" className="text-4xl "></Icon>
            </button>   
@@ -53,14 +56,14 @@ export default function Projects() {
 
          {/*main content section */}
 
-        <div className="flex flex-col justify-end items-center md:flex-row md:items-end gap-4  relative z-30 w-full h-110 ">
+        <div className="project-layout">
           
-            <div className="flex flex-col gap-4  w-full p-4 m-2 text-white/80">
+            <div className="flex flex-col gap-4 text-white/80 md:col-span-3">
               <h1 className="text-4xl">{currentProject.title}</h1>
 
                <ul className="flex justify-around w-fit gap-4" >
                  {currentProject.tech.map((t,i)=>{
-                  return <li key={i} className="bg-white/10 rounded-2xl p-2 backdrop-blur-lg">
+                  return <li key={i} className="chip chip-glass">
                     {t}
                     </li>
                   
@@ -71,12 +74,12 @@ export default function Projects() {
 
             </div>
 
-            <div className="flex flex-col justify-end gap-4 bg-black/50 rounded text-white w-full  p-4 m-2">
+            <div className="glass-dark flex flex-col justify-end gap-4 md:col-span-2">
                 <h4 className="text-white">Key Features</h4>
                 <ul>
                  {currentProject.features.map((f,i)=>{
                    return <li key={i} className="flex gap-2 items-center justify-start">
-                   <span className="inline-block w-1.5 h-1.5 bg-indigo-500 rounded-full shrink-0 "></span>
+                   <span className="bullet bg-indigo-500"></span>
                    <span>{f}</span> <br/>
                    </li>
                  })}
@@ -86,6 +89,7 @@ export default function Projects() {
                    <a
                     href={currentProject.liveUrl}
                     target="_blank"
+                    rel="noopener noreferrer"
                     className="action-btn"
                     >
                     <Icon icon="mdi:external-link"></Icon>
@@ -95,6 +99,7 @@ export default function Projects() {
                    <a 
                    href={currentProject.githubUrl}
                    target="_blank"
+                   rel="noopener noreferrer"
                    className="action-btn"
                    >
                     <Icon icon="mdi:github"></Icon>

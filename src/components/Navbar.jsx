@@ -25,7 +25,7 @@ export default function Navbar() {
     const navLinksDataElements = navLinksData.map((navLinksDataObj)=>{
    return (
      <li key={navLinksDataObj.id}>
-       <a href={navLinksDataObj.href} onClick={isMobile ? handleClose:null}>
+       <a className="nav-link" href={navLinksDataObj.href} onClick={isMobile ? handleClose:null}>
          <i className={navLinksDataObj.faIcon}></i>{navLinksDataObj.label}
        </a>
    </li>)
@@ -36,18 +36,19 @@ export default function Navbar() {
 
  
   return (<>
-   <header className="flex justify-between gap-4  fixed top-0 left-0 right-0 bg-gray-100 z-50 p-2 shadow-md">
-      <div className="logo">
-        <img src="./src/assets/Logo.jpg" 
+  
+   <header className="navbar-section">
+      <a className="logo" href="#home">
+        <img src="/raju_islam_logo.png" 
         alt="logo"
-        className="w-10 h-10 rounded-full"
+        className="w-14 h-14 rounded-full"
          />
-      </div>
+      </a>
 
       <div>
 
-        <nav className="hidden  md:flex md:justify-center bg-blue-300 ">
-         <ul className="flex gap-4">
+        <nav className="hidden md:flex md:justify-center">
+         <ul className="nav-pill">
            {renderNavLink(false)}
          </ul>
        </nav>
@@ -60,12 +61,13 @@ export default function Navbar() {
       </div>
 
     </header>
-   
-     
-     <div className={`fixed z-50  inset-0  ${display} justify-end  bg-red-500/20 `}
+
+     {/* //Modal section */}
+
+     <div className={`fixed inset-0 z-50 ${display} justify-end drawer-overlay`}
      onClick={handleClose}
      >
-        <nav className="w-[60%] h-screen bg-red-500/50 flex justify-between"
+        <nav className="drawer-panel"
         onClick={(e)=> e.stopPropagation()}
         >
 
