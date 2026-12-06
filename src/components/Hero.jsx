@@ -11,7 +11,7 @@ export default function Hero() {
           <div className="chip">👋 Hello, I'm</div>
           <h1 className="hero-title text-gradient">MD RAJU ISLAM</h1>
 
-          <h2 className="hero-role">Full-Stack PHP & Laravel Developer</h2>
+          <h2 className="hero-role">Full-Stack React & PHP Developer</h2>
 
           <p>"Crafting scalable full-stack web apps with React, PHP & Tailwind — driven by a deep love for problem solving and clean architecture."</p>
 

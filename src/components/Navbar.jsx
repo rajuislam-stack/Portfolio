@@ -39,9 +39,9 @@ export default function Navbar() {
   
    <header className="navbar-section">
       <a className="logo" href="#home">
-        <img src="/raju_islam_logo.png" 
+        <img src="/raju_islam_logo.svg" 
         alt="logo"
-        className="w-14 h-14 rounded-full"
+        className="w-14 h-14"
          />
       </a>
 
